@@ -84,14 +84,15 @@ class SMTPTester:
                 break
             response += chunk
             decoded = response.decode("utf-8", errors="replace")
-            lines = decoded.splitlines()
-            if lines:
-                last_line = lines[-1]
-                # RFC 5321: multi-line has '-' at 4th char ('250-'); last line has ' ' ('250 ')
-                if len(last_line) >= 4 and last_line[3] == " ":
-                    break
-                elif len(last_line) < 4 and len(response) > 0:
-                    break
+            if decoded.endswith("\n"):
+                lines = decoded.splitlines()
+                if lines:
+                    last_line = lines[-1]
+                    # RFC 5321: multi-line has '-' at 4th char ('250-'); last line has ' ' ('250 ')
+                    if len(last_line) >= 4 and last_line[3] == " ":
+                        break
+                    elif len(last_line) < 4 and len(response) > 0:
+                        break
         return response.decode("utf-8", errors="replace")
 
     def send_cmd(self, cmd: str) -> str:
@@ -191,6 +192,9 @@ class SMTPTester:
             date_header = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
             from_header_val = f'"{p2_name}" <{p2_sender}>' if p2_name else f"<{p2_sender}>"
 
+            # RFC 5321 dot-stuffing: leading period escaped with additional period
+            safe_body = "\r\n".join(".." + line if line.startswith(".") else line for line in body.splitlines())
+
             payload = (
                 f"From: {from_header_val}\r\n"
                 f"To: <{recipient}>\r\n"
@@ -198,7 +202,7 @@ class SMTPTester:
                 f"Subject: {subject}\r\n"
                 f"X-Mailer: Internal-SMTP-Audit-Tool\r\n"
                 f"\r\n"
-                f"{body}\r\n"
+                f"{safe_body}\r\n"
                 f".\r\n"
             )
 
