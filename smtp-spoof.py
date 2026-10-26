@@ -76,7 +76,7 @@ def main():
     # If essential arguments are missing, fall back to interactive mode
     if not (args.host and args.p1 and args.p2 and args.rcpt):
         print("=" * 60)
-        print("  Internal SMTP Relay & P1/P2 Header Audit Tool")
+        print("  🐾 SpoofHound: Internal SMTP Relay & P1/P2 Audit Tool")
         print("  (Interactive Mode - Press Ctrl+C to abort)")
         print("=" * 60 + "\n")
 

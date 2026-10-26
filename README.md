@@ -1,6 +1,13 @@
-# Internal SMTP Relay & P1/P2 Security Audit Tool
+# 🐾 SpoofHound
 
-A professional, modular security audit tool designed to evaluate Microsoft Exchange and corporate SMTP environments for anonymous internal relay misconfigurations, authentication bypasses, and **P1 (Envelope)** vs. **P2 (Header)** sender spoofing vulnerabilities.
+### Modern Internal SMTP Relay & P1/P2 Security Audit Suite
+
+[![Python](https://img.shields.io/badge/Python-3.9+-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/ziadabdo99/SpoofHound)
+[![Security Focus](https://img.shields.io/badge/Security-CVE--2024--49040%20Audit-red.svg)](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49040)
+[![Interface](https://img.shields.io/badge/Interface-GUI%20%2B%20CLI-blueviolet.svg)](#modern-gui-guide)
+
+**SpoofHound** is a professional, modular security audit tool designed to evaluate Microsoft Exchange and corporate SMTP environments for anonymous internal relay misconfigurations, authentication bypasses, and **P1 (Envelope)** vs. **P2 (Header)** sender spoofing vulnerabilities.
 
 Available with both a **modern desktop graphical user interface (GUI)** and a **headless command-line interface (CLI)**.
 
@@ -47,7 +54,7 @@ This tool evaluates:
 The project is structured with a decoupled, modular design separating the core protocol engine from user interfaces:
 
 ```
-mail-tool/
+SpoofHound/
 ├── smtp_core.py                  # Core engine: socket handling, protocol state machine, callbacks
 ├── smtp-spoof.py                 # Headless CLI: interactive prompts & scripted automation
 ├── gui.py                        # Desktop GUI: CustomTkinter responsive dark-mode interface

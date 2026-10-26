@@ -1,5 +1,5 @@
 """
-gui.py - Modern CustomTkinter GUI for Internal SMTP Relay & P1/P2 Security Audit Tool.
+gui.py - Modern CustomTkinter GUI for SpoofHound: Internal SMTP Relay & P1/P2 Security Audit Tool.
 
 Features:
 - Dark mode responsive interface.
@@ -96,7 +96,7 @@ class SMTPAuditApp(ctk.CTk):
     def __init__(self):
         super().__init__()
 
-        self.title("Internal SMTP Relay & P1/P2 Security Audit Tool")
+        self.title("SpoofHound - Internal SMTP Relay & P1/P2 Security Audit Tool")
         self.geometry("1100x740")
         self.minsize(900, 600)
 
