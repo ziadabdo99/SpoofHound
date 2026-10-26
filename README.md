@@ -1,11 +1,19 @@
-# 🐾 SpoofHound
+<p align="center">
+  <img src="assets/image.png" alt="SpoofHound Logo" width="180" style="border-radius: 20px;" />
+</p>
 
-### Modern Internal SMTP Relay & P1/P2 Security Audit Suite
+<h1 align="center">🐾 SpoofHound</h1>
 
-[![Python](https://img.shields.io/badge/Python-3.9+-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/ziadabdo99/SpoofHound)
-[![Security Focus](https://img.shields.io/badge/Security-CVE--2024--49040%20Audit-red.svg)](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49040)
-[![Interface](https://img.shields.io/badge/Interface-GUI%20%2B%20CLI-blueviolet.svg)](#modern-gui-guide)
+<p align="center">
+  <strong>Modern Internal SMTP Relay & P1/P2 Security Audit Suite</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.9+-blue.svg?logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://github.com/ziadabdo99/SpoofHound"><img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg" alt="Platform"></a>
+  <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49040"><img src="https://img.shields.io/badge/Security-CVE--2024--49040%20Audit-red.svg" alt="Security Focus"></a>
+  <a href="#modern-gui-guide"><img src="https://img.shields.io/badge/Interface-GUI%20%2B%20CLI-blueviolet.svg" alt="Interface"></a>
+</p>
 
 **SpoofHound** is a professional, modular security audit tool designed to evaluate Microsoft Exchange and corporate SMTP environments for anonymous internal relay misconfigurations, authentication bypasses, and **P1 (Envelope)** vs. **P2 (Header)** sender spoofing vulnerabilities.
 
