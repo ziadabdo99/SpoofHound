@@ -56,7 +56,8 @@ def read_multiline_input(prompt_text: str) -> str:
 
 def parse_args():
     parser = argparse.ArgumentParser(
-        description="Internal SMTP Relay & P1/P2 Header Spoofing Audit Tool"
+        description="SpoofHound: Internal SMTP Relay & P1/P2 Header Spoofing Audit Tool",
+        epilog="Developed by Ziad Abdo (@ziadabdo99) | https://github.com/ziadabdo99/SpoofHound",
     )
     parser.add_argument("--host", help="Internal SMTP Relay / Exchange Server IP or hostname")
     parser.add_argument("--port", type=int, default=25, help="SMTP port (default: 25)")
@@ -77,6 +78,7 @@ def main():
     if not (args.host and args.p1 and args.p2 and args.rcpt):
         print("=" * 60)
         print("  🐾 SpoofHound: Internal SMTP Relay & P1/P2 Audit Tool")
+        print("  Developed by: Ziad Abdo (@ziadabdo99)")
         print("  (Interactive Mode - Press Ctrl+C to abort)")
         print("=" * 60 + "\n")
 

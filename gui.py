@@ -262,6 +262,15 @@ class SMTPAuditApp(ctk.CTk):
         )
         self.btn_clear.grid(row=0, column=1, sticky="ew", padx=(4, 0), pady=0)
 
+        # Author Signature Footer
+        author_label = ctk.CTkLabel(
+            self.left_panel,
+            text="Developed by Ziad Abdo (@ziadabdo99)",
+            font=ctk.CTkFont(size=11),
+            text_color="#8b949e",
+        )
+        author_label.grid(row=22, column=0, sticky="ew", padx=10, pady=(8, 12))
+
         # =========================================================================
         # Right Column: Dynamic Status Card & Terminal Log
         # =========================================================================

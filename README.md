@@ -300,5 +300,13 @@ python -m py_compile smtp_core.py smtp-spoof.py gui.py
 
 ---
 
+## 👨‍💻 Author
+
+Developed with passion by **Ziad Abdo**
+- **GitHub**: [@ziadabdo99](https://github.com/ziadabdo99)
+- **Project**: [SpoofHound](https://github.com/ziadabdo99/SpoofHound)
+
+---
+
 ## Disclaimer
 This tool is intended strictly for authorized security auditing, administrative testing, and defensive posture validation. Unauthorized testing of mail servers without explicit written consent is illegal.

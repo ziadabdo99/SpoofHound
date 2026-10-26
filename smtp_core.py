@@ -1,9 +1,12 @@
 """
-smtp_core.py - Core SMTP Relay and P1/P2 Header Testing Engine.
+smtp_core.py - Core SMTP Relay and P1/P2 Header Testing Engine for SpoofHound.
 
 Provides decoupled audit logic, status enumerations, and real-time
 callback-driven logging for both CLI and GUI interfaces.
 """
+
+__author__ = "Ziad Abdo (@ziadabdo99)"
+__project__ = "SpoofHound"
 
 import socket
 import threading
@@ -200,7 +203,7 @@ class SMTPTester:
                 f"To: <{recipient}>\r\n"
                 f"Date: {date_header}\r\n"
                 f"Subject: {subject}\r\n"
-                f"X-Mailer: Internal-SMTP-Audit-Tool\r\n"
+                f"X-Mailer: SpoofHound-Audit-Tool (by Ziad Abdo)\r\n"
                 f"\r\n"
                 f"{safe_body}\r\n"
                 f".\r\n"
